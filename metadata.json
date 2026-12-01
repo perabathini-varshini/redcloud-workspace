@@ -1,0 +1,6 @@
+{
+  "name": "AKATSUKI — The Shinobi Dashboard",
+  "description": "A personalized Naruto Shippuden Akatsuki Chrome New Tab extension featuring an analog and digital clock, persistent countdown timer, non-repeating Naruto quotations, Open-Meteo weather, mission board, and categorized bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

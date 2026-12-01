@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 112" fill="none" role="img" aria-label="Akatsuki Red Cloud">
+  <defs>
+    <linearGradient id="akatsukiCrimson" x1="20" y1="16" x2="160" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B82532" />
+      <stop offset="100%" stop-color="#8A1822" />
+    </linearGradient>
+  </defs>
+  <!-- Crisp outer off-white Akatsuki cloud rim -->
+  <path
+    d="M44 86C25 86 12 74 12 58C12 44 22 33 36 31C42 17 57 9 74 10C87 11 98 18 104 28C110 24 118 22 126 23C144 25 157 38 159 54C165 59 169 66 168 74C167 86 156 94 142 94C133 94 125 90 120 84C112 91 100 95 88 94C77 93 68 88 62 81C56 84 50 86 44 86Z"
+    fill="url(#akatsukiCrimson)"
+    stroke="#EFEAEA"
+    stroke-width="3.6"
+    stroke-linejoin="round"
+  />
+  <!-- Signature Akatsuki inward cloud swirls -->
+  <path
+    d="M42 62C42 53 49 47 57 48C63 49 67 54 66 60C65 65 60 68 55 66C52 65 51 62 52 59"
+    stroke="#EFEAEA"
+    stroke-width="3.1"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <path
+    d="M114 48C122 45 131 49 134 57C137 64 133 72 125 74C119 75 113 71 112 65C111 61 114 58 118 58"
+    stroke="#EFEAEA"
+    stroke-width="3.1"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <path
+    d="M84 36C89 33 95 35 97 40C99 45 96 50 91 51C88 51 85 49 85 46"
+    stroke="#EFEAEA"
+    stroke-width="2.7"
+    stroke-linecap="round"
+    fill="none"
+  />
+</svg>
